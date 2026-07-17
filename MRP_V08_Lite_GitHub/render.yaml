@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mrp-v08-lite
+    env: docker
+    plan: free
+    autoDeploy: true
